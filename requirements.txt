@@ -1,0 +1,11 @@
+# AI InfoHub Client - Requirements
+# Python 3.9+
+
+# Streamlit Framework (updated for Python 3.13 compatibility)
+streamlit>=1.31.0
+
+# HTTP Client
+requests>=2.31.0
+
+# Utilities
+python-dotenv>=1.0.0
